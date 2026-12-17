@@ -1,0 +1,14 @@
+{
+  "name": "dashboard-gerencial-sufis-creama-2027",
+  "version": "1.0.0",
+  "description": "Dashboard Gerencial 2027 da Superintendência de Fiscalização (SUFIS / CREA-MA) em localhost com autenticação de edição e proteção LGPD.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup-user": "node setup_user.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}

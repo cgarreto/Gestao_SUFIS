@@ -1,0 +1,20 @@
+# Credenciais locais e logs sensíveis (NUNCA enviar ao GitHub)
+config/auth.json
+data/diarias_log.json
+data/*.tmp
+
+# Planilhas, documentos de apoio, pacotes ZIP e temporários do Office (LGPD)
+*.xlsx
+*.xls
+*.pdf
+*.zip
+*.pptx
+*.docx
+~$*
+desktop.ini
+node_modules/
+.DS_Store
+Thumbs.db
+Dashboard_Fiscalizacao_2027_CREA_MA.html
+Abrir_Dashboard.bat
+LEIA-ME.txt

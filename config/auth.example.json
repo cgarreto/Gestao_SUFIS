@@ -1,0 +1,10 @@
+{
+  "updatedAt": "2026-12-17T00:00:00.000Z",
+  "users": [
+    {
+      "username": "SUFIS",
+      "salt": "GERADO_AUTOMATICAMENTE_PELO_SETUP_USER_JS",
+      "hash": "GERADO_AUTOMATICAMENTE_PELO_SETUP_USER_JS"
+    }
+  ]
+}
